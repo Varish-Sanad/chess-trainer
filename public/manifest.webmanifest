@@ -1,0 +1,9 @@
+{
+  "name": "Chess Trainer",
+  "short_name": "Chess",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#11191c",
+  "theme_color": "#11191c",
+  "icons": [{ "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }]
+}
